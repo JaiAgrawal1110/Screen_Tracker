@@ -1,0 +1,42 @@
+{
+    "thresholds": {
+        "youtube_minutes": 60,
+        "instagram_minutes": 60,
+        "total_screen_minutes": 120,
+        "netflix_minutes": 90,
+        "twitter_minutes": 45
+    },
+    "idle_timeout_seconds": 300,
+    "tracking_interval_seconds": 1,
+    "notifications_enabled": true,
+    "auto_start": false,
+    "productive_apps": [
+        "Code", "code", "VSCode",
+        "PyCharm", "pycharm",
+        "Notepad++", "notepad++",
+        "Word", "Excel", "PowerPoint",
+        "cmd", "powershell", "WindowsTerminal",
+        "python", "IDLE"
+    ],
+    "productive_websites": [
+        "github.com", "stackoverflow.com",
+        "docs.python.org", "developer.mozilla.org",
+        "leetcode.com", "hackerrank.com",
+        "coursera.org", "udemy.com",
+        "medium.com", "dev.to"
+    ],
+    "distracting_apps": [
+        "chrome", "firefox", "edge",
+        "Discord", "Slack",
+        "Spotify"
+    ],
+    "distracting_websites": [
+        "youtube.com", "instagram.com",
+        "netflix.com", "twitter.com",
+        "facebook.com", "tiktok.com",
+        "reddit.com", "twitch.tv"
+    ],
+    "report_export_path": "reports/exports/",
+    "database_path": "screen_time.db",
+    "log_level": "INFO"
+}
